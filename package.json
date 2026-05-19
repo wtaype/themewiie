@@ -1,0 +1,60 @@
+{
+  "name": "themewii",
+  "displayName": "ThemeWii",
+  "description": "🌊 Two ultra-lightweight Ocean Dark themes for VS Code. DarkWii (deep navy) & OceanWii (Oceanic Next). Pure JSON — zero RAM overhead, zero background processes.",
+  "version": "1.0.0",
+  "publisher": "wtaype",
+  "license": "MIT",
+  "icon": "recursos/icono/icon.png",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "ocean",
+    "oceanic",
+    "navy",
+    "blue",
+    "darkwii",
+    "oceanwii",
+    "themewii",
+    "lightweight",
+    "fast",
+    "minimal",
+    "color-theme",
+    "dark-theme",
+    "javascript",
+    "typescript",
+    "python"
+  ],
+  "galleryBanner": {
+    "color": "#0D1419",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "DarkWii",
+        "uiTheme": "vs-dark",
+        "path": "./themes/darkwii-color-theme.json"
+      },
+      {
+        "label": "OceanWii",
+        "uiTheme": "vs-dark",
+        "path": "./themes/oceanwii-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wtaype/themewiie"
+  },
+  "bugs": {
+    "url": "https://github.com/wtaype/themewiie/issues"
+  },
+  "homepage": "https://github.com/wtaype/themewiie#readme"
+}

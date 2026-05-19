@@ -1,0 +1,17 @@
+# Files excluded from the VSIX package
+# Keep the package lean — only ship what's needed
+
+.vscode/**
+.git/**
+.gitignore
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Screenshots (too heavy for the package, shown via GitHub URLs in README)
+images/**
+
+# Development notes
+*.todo
+*.notes
+CONTRIBUTING.md
